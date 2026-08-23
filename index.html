@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description"
+        content="Página con descripción de vida profesional hecha con HTML5 nativo.">
+    <meta name="keywords"
+        content="UCB, Universidad, Curriculum, Profesion">
+    <meta name="author" content="Brenett Eichentopf Sanchez">
+    <title>Vida profesional</title>
+</head>
+<body>
+    <header role="Banner">
+        <img src="./assets/images/nether.png" alt="a nether gufy" width="1270" height="200"><br>
+        <nav aria-label="Navegacion principal del sitio">
+             <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#infacademica">Informacion académica</a></li>
+                <!-- cursos,  contactos, habilidades -->
+                <li><a href="#cursos">Cursos</a></li> 
+                <li><a href="#habilidades">Habilidades</a></li> 
+                <li><a href="#contactos">Contactos</a></li> 
+
+             </ul>
+        </nav>
+        <hr>
+        
+    </header>
+    <main id="main-content" role="main">
+        <section id="inicio" aria-labelledby="inicio-heading">
+            <h1>Introducción</h1>
+            <img src="./assets/images/foto.jpg" alt="foto de perfil" width="200" height="200"><br>
+            <h2>Brenett Eichentopf Sanchez</h2>
+            <p>Estudiante de Ingeniería de Sistemas en la Universidad Catolica Boliviana "San Pablo"</p>
+            
+        </section>
+        <hr>
+        <section id="infacademica" aria-labelledby="info-heading">
+            <h1>Información académica</h1>
+            <fieldset>
+                <p><strong>Universidad:</strong> Universidad Catolica Boliviana "San Pablo"</p>
+                <p><strong>Carrera:</strong> Ingeniería de Sistemas</p>
+                <p><strong>Año de ingreso:</strong> 2025</p>
+            </fieldset>
+            
+        </section>
+        <hr>
+        <section id="cursos" aria-labelledby="cursos-heading">
+            <h1>Cursos</h1>
+            <fieldset>
+                <h3>Ingeniería de Sistemas - Pregrado - Universidad Catolica Boliviana "San Pablo"</h3>
+                <p><strong>Periodo:</strong> 2025 - Actualidad (2026)</p>
+                <h3>Progreso en semestres:</h3>
+                <progress value="4" max="9" role="progressbar" 
+                aria-label="Progreso en semestres" aria-valuenow="4" aria-valuemin="0" 
+                aria-valuemax="9" aria-valuetext="4 de 9 semestres completados"></progress>
+            </fieldset>
+        </section>
+        <hr>
+        <section id="habilidades" aria-labelledby="habilidades-heading">
+            <h1>Habilidades</h1>
+            <fieldset>
+                <details>
+                    <summary>Ingeniería de Sistemas:</summary>
+                    <p>Habilidades técnicas y conocimientos en el área para comprender sistemas complejos</p>
+                    <ul>
+                        <li>Programación en Python, Java y C++</li>
+                        <li>Gestión de bases de datos (SQL)</li>
+                        <li>Desarrollo web (HTML, CSS, JavaScript)</li>
+                        <li>Conocimientos en sistemas operativos</li>
+                        <li>Uso de herramientas de desarrollo (Git)</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Diseño gráfico y comunicación visual:</summary>
+                    <p>Habilidades para crear contenido visual atractivo y efectivo, además de habilidades para crear animaciones</p>
+                    <ul>
+                        <li>Diseño de interfaces de usuario (UI)</li>
+                        <li>Creación de gráficos y elementos visuales</li>
+                        <li>Edición de imágenes y videos</li>
+                        <li>Conocimientos en teoría del color y composición visual</li>
+                        <li>Creación de animaciones y efectos visuales</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Habilidades blandas:</summary>
+                    <p>Habilidades de comunicación efectiva para facilitar el trabajo en equipo.</p>
+                    <ul>
+                        <li>Control de calidad</li>
+                        <li>Resolución de problemas</li>
+                        <li>Gestión del tiempo</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Idiomas:</summary>
+                    <p>Capacidad para comunicarse en diferentes idiomas</p>
+                    <ul>
+                        <li>Español (nativo)</li>
+                        <li>Inglés (Nivel B2)</li>
+                    </ul>
+                </details>
+            </fieldset>
+        </section>
+        <hr>
+        <!-- Seccion de contactos -->
+        <section id="contactos" aria-labelledby="contactos-footer">
+            <fieldset>
+                <h1>Contactos:</h1>
+                <address>
+                    <p><strong>Número telefónico:</strong> +591 62383463</p>
+                    <p><strong>Correo electrónico (trabajo):</strong> brenett.eichentopf@ucb.edu.bo</p>
+                    <p><strong>Discord:</strong> helpybren1290</p>
+                </address>
+            </fieldset>
+        </section>
+        <hr>
+        <!-- Apartado de información general -->
+        <footer role="contentinfo">
+            <p><small>&copy; 2026 Brenett Eichentopf Sanchez. Todos los derechos reservados.</small></p>
+            <p><small>Sitio creado con HTML5 nativo.</small></p>
+        </footer>
+    </main>
+</body>
+</html>
