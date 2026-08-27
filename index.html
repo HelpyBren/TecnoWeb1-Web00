@@ -12,12 +12,25 @@
 </head>
 <body>
     <a href="#main-content">Saltar al contenido principal</a>
-    <header role="Banner">
+    <header role="banner">
         <picture>
             <source media="(max-width: 600px)" srcset="./assets/images/nether-small.png">
             <source media="(min-width: 601px)" srcset="./assets/images/nether.png">
             <img src="./assets/images/nether.png" alt="Imagen de portada del sitio" width="1270" height="200">
-        </picture><br>
+        </picture>
+        <br>
+        <img src="./assets/images/foto.jpg" alt="Fotografía profesional de Brenett Eichentopf Sanchez" width="120" height="120">
+
+        <h1>Brenett Eichentopf Sanchez</h1>
+        <p>Estudiante de Ingeniería de Sistemas</p>
+        <p>Futuro desarrollador de software, con interés en la creación de soluciones web claras y accesibles.</p>
+
+        <address>
+            La Paz, Bolivia<br>
+            brenett.eichentopf@ucb.edu.bo<br>
+            +591 62383463
+        </address>
+
         <nav aria-label="Navegacion principal del sitio">
              <ul>
                 <li><a href="#inicio">Perfil</a></li>
@@ -39,16 +52,20 @@
     </header>
     <main id="main-content" role="main">
         <section id="inicio" aria-labelledby="inicio-heading">
-            <h1>Brenett Eichentopf Sanchez</h1>
+            <h2 id="inicio-heading">Perfil profesional</h2>
             <picture>
                 <source media="(max-width: 600px)" srcset="./assets/images/foto-pequena.jpg">
                 <source media="(min-width: 601px)" srcset="./assets/images/foto.jpg">
                 <img src="./assets/images/foto.jpg" alt="foto de perfil" width="200" height="200">
             </picture><br>
-            <h2 id="inicio-heading">Perfil profesional</h2>
             <p>Soy <strong>estudiante de Ingeniería de Sistemas</strong> en la Universidad Catolica Boliviana "San Pablo". Me interesa el <em>desarrollo web</em> y la resolución de problemas mediante software.</p>
             <p>Mis principales fortalezas son: <mark>trabajo en equipo</mark>, <mark>capacidad de aprendizaje rápido</mark> y <mark>organización</mark>.</p>
             <p><strong>Objetivo profesional:</strong> Consolidarme como desarrollador de software, adquiriendo experiencia práctica en proyectos reales mientras finalizo mi carrera universitaria.</p>
+
+            <aside aria-label="Información complementaria">
+                <h3>Fuera del código</h3>
+                <p>Cuando no estoy programando, me gusta explorar temas de diseño y videojuegos, lo que me ayuda a pensar en interfaces más intuitivas para mis proyectos.</p>
+            </aside>
         </section>
         <hr>
         <section id="infacademica" aria-labelledby="info-heading">
@@ -118,19 +135,28 @@
                         <li>Java</li>
                         <li>C++</li>
                         <li>SQL</li>
+                        <li>Adobe Animate (Flash)</li>
                     </ul>
                     <h3>Nivel de dominio</h3>
                     <p>
                         HTML5:
-                        <meter min="0" max="10" value="9" aria-label="Nivel de dominio en HTML5">9 de 10</meter>
+                        <meter min="0" max="10" value="8" aria-label="Nivel de dominio en HTML5">8 de 10</meter>
                     </p>
                     <p>
                         Python:
-                        <meter min="0" max="10" value="7" aria-label="Nivel de dominio en Python">7 de 10</meter>
+                        <meter min="0" max="10" value="6" aria-label="Nivel de dominio en Python">6 de 10</meter>
                     </p>
                     <p>
                         JavaScript:
-                        <meter min="0" max="10" value="5" aria-label="Nivel de dominio en JavaScript">5 de 10</meter>
+                        <meter min="0" max="10" value="4" aria-label="Nivel de dominio en JavaScript">4 de 10</meter>
+                    </p>
+                    <p>
+                        Java:
+                        <meter min="0" max="10" value="9" aria-label="Nivel de dominio en Java">9 de 10</meter>
+                    </p>
+                    <p>
+                        C++:
+                        <meter min="0" max="10" value="7" aria-label="Nivel de dominio en C++">7 de 10</meter>
                     </p>
                 </details>
                 <details>
@@ -148,6 +174,17 @@
                         <li>Control de calidad</li>
                         <li>Resolución de problemas</li>
                         <li>Gestión del tiempo</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Diseño gráfico y comunicación visual:</summary>
+                    <p>Habilidades para crear contenido visual atractivo y efectivo, además de habilidades para crear animaciones</p>
+                    <ul>
+                        <li>Diseño de interfaces de usuario (UI)</li>
+                        <li>Creación de gráficos y elementos visuales</li>
+                        <li>Edición de imágenes y videos</li>
+                        <li>Conocimientos en teoría del color y composición visual</li>
+                        <li>Creación de animaciones y efectos visuales</li>
                     </ul>
                 </details>
             </fieldset>
@@ -170,7 +207,7 @@
                 </li>
                 <li>
                     Certificación en inglés Nivel B2 —
-                    <time datetime="2024-11">Noviembre 2024</time>
+                    <time datetime="2026">2026</time>
                 </li>
             </ul>
         </section>
@@ -213,7 +250,7 @@
                 <p><strong>Tecnologías:</strong> HTML5</p>
                 <p><strong>Rol:</strong> Desarrollador único</p>
                 <p><strong>Resultado:</strong> Página funcional, accesible y organizada para la materia de Tecnologías Web.</p>
-                <p><strong>Enlace:</strong> <a href="https://github.com/">Repositorio en GitHub</a></p>
+                <p><strong>Enlace:</strong> <a href="https://github.com/HelpyBren/TecnoWeb1-Web00">HelpyBren/TecnoWeb1-Web00 en GitHub</a></p>
             </article>
 
             <article>
@@ -222,7 +259,6 @@
                 <p><strong>Tecnologías:</strong> Python, SQL</p>
                 <p><strong>Rol:</strong> Desarrollador en equipo (backend)</p>
                 <p><strong>Resultado:</strong> Prototipo funcional presentado y aprobado en la materia correspondiente.</p>
-                <p><strong>Enlace:</strong> <a href="https://github.com/">Repositorio en GitHub</a></p>
             </article>
         </section>
         <hr>
@@ -230,25 +266,24 @@
             <h2 id="portafolio-heading">Portafolio multimedia</h2>
 
             <figure>
-                <img src="./assets/images/proyecto.jpg" alt="Captura de pantalla del proyecto de hoja de vida" width="400" height="250">
-                <figcaption>Vista previa del proyecto de hoja de vida en HTML5.</figcaption>
+                <img src="./assets/images/proyecto.png" alt="Captura de pantalla del proyecto de hoja de vida" width="400" height="250">
+                <figcaption>Vista previa de portafolio multimedia.</figcaption>
             </figure>
 
             <figure>
                 <audio controls>
-                    <source src="./assets/audio/presentacion.mp3" type="audio/mpeg">
+                    <source src="./assets/audio/presentacion.ogg" type="audio/ogg">
                     Tu navegador no soporta el elemento de audio.
                 </audio>
-                <figcaption>Presentación de audio: breve introducción personal.</figcaption>
+                <figcaption>Demostración de audio.</figcaption>
             </figure>
 
             <figure>
                 <video controls width="400" height="250">
                     <source src="./assets/video/proyecto.mp4" type="video/mp4">
-                    <track kind="subtitles" src="./assets/video/subtitulos.vtt" srclang="es" label="Español">
                     Tu navegador no soporta el elemento de video.
                 </video>
-                <figcaption>Video demostrativo del proyecto de hoja de vida.</figcaption>
+                <figcaption>Video demostrativo de portafolio multimedia.</figcaption>
             </figure>
         </section>
         <hr>
