@@ -11,80 +11,138 @@
     <title>Vida profesional</title>
 </head>
 <body>
+    <a href="#main-content">Saltar al contenido principal</a>
     <header role="Banner">
-        <img src="./assets/images/nether.png" alt="a nether gufy" width="1270" height="200"><br>
+        <picture>
+            <source media="(max-width: 600px)" srcset="./assets/images/nether-small.png">
+            <source media="(min-width: 601px)" srcset="./assets/images/nether.png">
+            <img src="./assets/images/nether.png" alt="Imagen de portada del sitio" width="1270" height="200">
+        </picture><br>
         <nav aria-label="Navegacion principal del sitio">
              <ul>
-                <li><a href="#introduccion">Introducción</a></li>
-                <li><a href="#infacademica">Informacion académica</a></li>
-                <!-- cursos,  contactos, habilidades -->
-                <li><a href="#cursos">Cursos</a></li> 
-                <li><a href="#habilidades">Habilidades</a></li> 
-                <li><a href="#contactos">Contactos</a></li> 
-
+                <li><a href="#inicio">Perfil</a></li>
+                <li><a href="#infacademica">Formación académica</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#certificaciones">Certificaciones</a></li>
+                <li><a href="#idiomas">Idiomas</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#contactos">Contactos</a></li>
              </ul>
         </nav>
+        <p>
+            <a href="./assets/documents/cv-brenett-eichentopf.pdf" download>Descargar CV en PDF</a>
+        </p>
         <hr>
         
     </header>
     <main id="main-content" role="main">
         <section id="inicio" aria-labelledby="inicio-heading">
-            <h1>Introducción</h1>
-            <img src="./assets/images/foto.jpg" alt="foto de perfil" width="200" height="200"><br>
-            <h2>Brenett Eichentopf Sanchez</h2>
-            <p>Estudiante de Ingeniería de Sistemas en la Universidad Catolica Boliviana "San Pablo"</p>
-            
+            <h1>Brenett Eichentopf Sanchez</h1>
+            <picture>
+                <source media="(max-width: 600px)" srcset="./assets/images/foto-pequena.jpg">
+                <source media="(min-width: 601px)" srcset="./assets/images/foto.jpg">
+                <img src="./assets/images/foto.jpg" alt="foto de perfil" width="200" height="200">
+            </picture><br>
+            <h2 id="inicio-heading">Perfil profesional</h2>
+            <p>Soy <strong>estudiante de Ingeniería de Sistemas</strong> en la Universidad Catolica Boliviana "San Pablo". Me interesa el <em>desarrollo web</em> y la resolución de problemas mediante software.</p>
+            <p>Mis principales fortalezas son: <mark>trabajo en equipo</mark>, <mark>capacidad de aprendizaje rápido</mark> y <mark>organización</mark>.</p>
+            <p><strong>Objetivo profesional:</strong> Consolidarme como desarrollador de software, adquiriendo experiencia práctica en proyectos reales mientras finalizo mi carrera universitaria.</p>
         </section>
         <hr>
         <section id="infacademica" aria-labelledby="info-heading">
-            <h1>Información académica</h1>
-            <fieldset>
-                <p><strong>Universidad:</strong> Universidad Catolica Boliviana "San Pablo"</p>
-                <p><strong>Carrera:</strong> Ingeniería de Sistemas</p>
-                <p><strong>Año de ingreso:</strong> 2025</p>
-            </fieldset>
-            
+            <h2 id="info-heading">Formación académica</h2>
+            <article>
+                <h3>Ingeniería de Sistemas</h3>
+                <p><strong>Institución:</strong> Universidad Catolica Boliviana "San Pablo"</p>
+                <p>
+                    <time datetime="2025">2025</time> -
+                    <time datetime="2026">Actualidad</time>
+                </p>
+                <p><strong>Grado obtenido:</strong> En curso (pregrado)</p>
+                <h3>Progreso en semestres:</h3>
+                <progress value="4" max="9" role="progressbar"
+                aria-label="Progreso en semestres" aria-valuenow="4" aria-valuemin="0"
+                aria-valuemax="9" aria-valuetext="4 de 9 semestres completados"></progress>
+            </article>
         </section>
         <hr>
-        <section id="cursos" aria-labelledby="cursos-heading">
-            <h1>Cursos</h1>
-            <fieldset>
-                <h3>Ingeniería de Sistemas - Pregrado - Universidad Catolica Boliviana "San Pablo"</h3>
-                <p><strong>Periodo:</strong> 2025 - Actualidad (2026)</p>
-                <h3>Progreso en semestres:</h3>
-                <progress value="4" max="9" role="progressbar" 
-                aria-label="Progreso en semestres" aria-valuenow="4" aria-valuemin="0" 
-                aria-valuemax="9" aria-valuetext="4 de 9 semestres completados"></progress>
-            </fieldset>
+        <section id="experiencia" aria-labelledby="experiencia-heading">
+            <h2 id="experiencia-heading">Experiencia profesional</h2>
+
+            <article>
+                <h3>Ayudante de cátedra</h3>
+                <p><strong>Institución:</strong> Universidad Catolica Boliviana "San Pablo"</p>
+                <p>
+                    <time datetime="2026-02">Febrero 2026</time> -
+                    <time datetime="2026-07">Julio 2026</time>
+                </p>
+                <p><strong>Funciones:</strong> Apoyo a estudiantes de primeros semestres en materias de programación, resolución de dudas y revisión de ejercicios prácticos.</p>
+                <p><strong>Logro principal:</strong> Mejora en la comprensión de los estudiantes en los ejercicios de laboratorio asignados.</p>
+            </article>
+
+            <article>
+                <h3>Desarrollador web (proyecto académico)</h3>
+                <p><strong>Institución:</strong> Universidad Catolica Boliviana "San Pablo"</p>
+                <p>
+                    <time datetime="2025-08">Agosto 2025</time> -
+                    <time datetime="2025-12">Diciembre 2025</time>
+                </p>
+                <p><strong>Funciones:</strong> Diseño y maquetación de páginas web con HTML5 y CSS3 para proyectos de la materia de Tecnologías Web.</p>
+                <p><strong>Logro principal:</strong> Entrega de todos los proyectos con calificación sobresaliente.</p>
+            </article>
+
+            <article>
+                <h3>Voluntario en soporte técnico</h3>
+                <p><strong>Institución:</strong> Colegio local, La Paz</p>
+                <p>
+                    <time datetime="2024-06">Junio 2024</time> -
+                    <time datetime="2024-08">Agosto 2024</time>
+                </p>
+                <p><strong>Funciones:</strong> Mantenimiento básico de computadoras y apoyo en la instalación de programas para docentes.</p>
+                <p><strong>Logro principal:</strong> Reducción del tiempo de espera para resolver problemas técnicos en el colegio.</p>
+            </article>
         </section>
         <hr>
         <section id="habilidades" aria-labelledby="habilidades-heading">
-            <h1>Habilidades</h1>
+            <h2 id="habilidades-heading">Habilidades</h2>
             <fieldset>
                 <details>
-                    <summary>Ingeniería de Sistemas:</summary>
-                    <p>Habilidades técnicas y conocimientos en el área para comprender sistemas complejos</p>
+                    <summary>Lenguajes y tecnologías:</summary>
                     <ul>
-                        <li>Programación en Python, Java y C++</li>
-                        <li>Gestión de bases de datos (SQL)</li>
-                        <li>Desarrollo web (HTML, CSS, JavaScript)</li>
-                        <li>Conocimientos en sistemas operativos</li>
-                        <li>Uso de herramientas de desarrollo (Git)</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>SQL</li>
+                    </ul>
+                    <h3>Nivel de dominio</h3>
+                    <p>
+                        HTML5:
+                        <meter min="0" max="10" value="9" aria-label="Nivel de dominio en HTML5">9 de 10</meter>
+                    </p>
+                    <p>
+                        Python:
+                        <meter min="0" max="10" value="7" aria-label="Nivel de dominio en Python">7 de 10</meter>
+                    </p>
+                    <p>
+                        JavaScript:
+                        <meter min="0" max="10" value="5" aria-label="Nivel de dominio en JavaScript">5 de 10</meter>
+                    </p>
+                </details>
+                <details>
+                    <summary>Herramientas de desarrollo:</summary>
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>Visual Studio Code</li>
                     </ul>
                 </details>
                 <details>
-                    <summary>Diseño gráfico y comunicación visual:</summary>
-                    <p>Habilidades para crear contenido visual atractivo y efectivo, además de habilidades para crear animaciones</p>
-                    <ul>
-                        <li>Diseño de interfaces de usuario (UI)</li>
-                        <li>Creación de gráficos y elementos visuales</li>
-                        <li>Edición de imágenes y videos</li>
-                        <li>Conocimientos en teoría del color y composición visual</li>
-                        <li>Creación de animaciones y efectos visuales</li>
-                    </ul>
-                </details>
-                <details>
-                    <summary>Habilidades blandas:</summary>
+                    <summary>Habilidades profesionales:</summary>
                     <p>Habilidades de comunicación efectiva para facilitar el trabajo en equipo.</p>
                     <ul>
                         <li>Control de calidad</li>
@@ -92,27 +150,175 @@
                         <li>Gestión del tiempo</li>
                     </ul>
                 </details>
-                <details>
-                    <summary>Idiomas:</summary>
-                    <p>Capacidad para comunicarse en diferentes idiomas</p>
-                    <ul>
-                        <li>Español (nativo)</li>
-                        <li>Inglés (Nivel B2)</li>
-                    </ul>
-                </details>
             </fieldset>
         </section>
         <hr>
+        <section id="certificaciones" aria-labelledby="certificaciones-heading">
+            <h2 id="certificaciones-heading">Certificaciones y cursos</h2>
+            <ul>
+                <li>
+                    Curso "Introducción a HTML5 y CSS3" —
+                    <time datetime="2025-06">Junio 2025</time>
+                </li>
+                <li>
+                    Taller de Git y control de versiones —
+                    <time datetime="2025-09">Septiembre 2025</time>
+                </li>
+                <li>
+                    Seminario de bases de datos SQL —
+                    <time datetime="2026-01">Enero 2026</time>
+                </li>
+                <li>
+                    Certificación en inglés Nivel B2 —
+                    <time datetime="2024-11">Noviembre 2024</time>
+                </li>
+            </ul>
+        </section>
+        <hr>
+        <section id="idiomas" aria-labelledby="idiomas-heading">
+            <h2 id="idiomas-heading">Idiomas</h2>
+            <table>
+                <caption>Nivel de idiomas</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Idioma</th>
+                        <th scope="col">Lectura</th>
+                        <th scope="col">Escritura</th>
+                        <th scope="col">Conversación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Español</th>
+                        <td>Avanzado</td>
+                        <td>Avanzado</td>
+                        <td>Nativo</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Inglés</th>
+                        <td>Intermedio</td>
+                        <td>Intermedio</td>
+                        <td>Básico</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <hr>
+        <section id="proyectos" aria-labelledby="proyectos-heading">
+            <h2 id="proyectos-heading">Proyectos destacados</h2>
+
+            <article>
+                <h3>Hoja de vida en HTML5</h3>
+                <p><strong>Descripción:</strong> Página web personal desarrollada con HTML5 nativo, sin frameworks, aplicando etiquetas semánticas y criterios de accesibilidad.</p>
+                <p><strong>Tecnologías:</strong> HTML5</p>
+                <p><strong>Rol:</strong> Desarrollador único</p>
+                <p><strong>Resultado:</strong> Página funcional, accesible y organizada para la materia de Tecnologías Web.</p>
+                <p><strong>Enlace:</strong> <a href="https://github.com/">Repositorio en GitHub</a></p>
+            </article>
+
+            <article>
+                <h3>Sistema de gestión académica (proyecto de curso)</h3>
+                <p><strong>Descripción:</strong> Aplicación básica para el registro de notas y asistencia de estudiantes.</p>
+                <p><strong>Tecnologías:</strong> Python, SQL</p>
+                <p><strong>Rol:</strong> Desarrollador en equipo (backend)</p>
+                <p><strong>Resultado:</strong> Prototipo funcional presentado y aprobado en la materia correspondiente.</p>
+                <p><strong>Enlace:</strong> <a href="https://github.com/">Repositorio en GitHub</a></p>
+            </article>
+        </section>
+        <hr>
+        <section id="portafolio" aria-labelledby="portafolio-heading">
+            <h2 id="portafolio-heading">Portafolio multimedia</h2>
+
+            <figure>
+                <img src="./assets/images/proyecto.jpg" alt="Captura de pantalla del proyecto de hoja de vida" width="400" height="250">
+                <figcaption>Vista previa del proyecto de hoja de vida en HTML5.</figcaption>
+            </figure>
+
+            <figure>
+                <audio controls>
+                    <source src="./assets/audio/presentacion.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+                <figcaption>Presentación de audio: breve introducción personal.</figcaption>
+            </figure>
+
+            <figure>
+                <video controls width="400" height="250">
+                    <source src="./assets/video/proyecto.mp4" type="video/mp4">
+                    <track kind="subtitles" src="./assets/video/subtitulos.vtt" srclang="es" label="Español">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <figcaption>Video demostrativo del proyecto de hoja de vida.</figcaption>
+            </figure>
+        </section>
+        <hr>
         <!-- Seccion de contactos -->
-        <section id="contactos" aria-labelledby="contactos-footer">
-            <fieldset>
-                <h1>Contactos:</h1>
+        <section id="contactos" aria-labelledby="contactos-heading">
+            <h2 id="contactos-heading">Contactos</h2>
+
+            <dialog open aria-label="Información de contacto rápida">
                 <address>
                     <p><strong>Número telefónico:</strong> +591 62383463</p>
                     <p><strong>Correo electrónico (trabajo):</strong> brenett.eichentopf@ucb.edu.bo</p>
                     <p><strong>Discord:</strong> helpybren1290</p>
                 </address>
-            </fieldset>
+            </dialog>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Formulario de contacto</legend>
+
+                    <p>
+                        <label for="nombre">Nombre completo:</label><br>
+                        <input type="text" id="nombre" name="nombre"
+                            placeholder="Escribe tu nombre"
+                            minlength="3" maxlength="60" required>
+                    </p>
+
+                    <p>
+                        <label for="correo">Correo electrónico:</label><br>
+                        <input type="email" id="correo" name="correo"
+                            placeholder="correo@ejemplo.com" required>
+                    </p>
+
+                    <p>
+                        <label for="telefono">Teléfono:</label><br>
+                        <input type="tel" id="telefono" name="telefono"
+                            placeholder="Ej: 70000000"
+                            pattern="[0-9]{7,8}"
+                            aria-describedby="telefono-ayuda">
+                        <br>
+                        <small id="telefono-ayuda">Solo números, 7 u 8 dígitos.</small>
+                    </p>
+
+                    <p>
+                        <label for="motivo">Motivo de contacto:</label><br>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">-- Selecciona una opción --</option>
+                            <option value="trabajo">Oferta laboral</option>
+                            <option value="proyecto">Colaboración en proyecto</option>
+                            <option value="consulta">Consulta académica</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="mensaje">Mensaje:</label><br>
+                        <textarea id="mensaje" name="mensaje" rows="5" cols="40"
+                            minlength="10" maxlength="500" required></textarea>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="aceptacion" name="aceptacion" required>
+                        <label for="aceptacion">Acepto que mis datos sean usados para responder este mensaje.</label>
+                    </p>
+
+                    <p>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpiar</button>
+                    </p>
+                </fieldset>
+            </form>
         </section>
         <hr>
         <!-- Apartado de información general -->
