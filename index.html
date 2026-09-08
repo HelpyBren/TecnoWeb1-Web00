@@ -9,6 +9,12 @@
         content="UCB, Universidad, Curriculum, Profesion">
     <meta name="author" content="Brenett Eichentopf Sanchez">
     <title>Vida profesional</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <a href="#main-content">Saltar al csontenido principal</a>
@@ -18,20 +24,23 @@
             <source media="(min-width: 601px)" srcset="./assets/images/nether.png">
             <img src="./assets/images/nether.png" alt="Imagen de portada del sitio" width="1270" height="200">
         </picture>
-        <br>
-        <img src="./assets/images/foto.jpg" alt="Fotografía profesional de Brenett Eichentopf Sanchez" width="120" height="120">
+        <div class="header-info">
+            <img src="./assets/images/foto.jpg" alt="Fotografía profesional de Brenett Eichentopf Sanchez" width="120" height="120" class="header-foto">
 
-        <h1>Brenett Eichentopf Sanchez</h1>
-        <p>Estudiante de Ingeniería de Sistemas</p>
-        <p>Futuro desarrollador de software, con interés en la creación de soluciones web claras y accesibles.</p>
+            <div class="header-texto">
+                <h1>Brenett Eichentopf Sanchez</h1>
+                <p>Estudiante de Ingeniería de Sistemas</p>
+                <p>Futuro desarrollador de software, con interés en la creación de soluciones web claras y accesibles.</p>
 
-        <address>
-            La Paz, Bolivia<br>
-            brenett.eichentopf@ucb.edu.bo<br>
-            +591 62383463
-        </address>
+                <address>
+                    La Paz, Bolivia<br>
+                    brenett.eichentopf@ucb.edu.bo<br>
+                    +591 62383463
+                </address>
+            </div>
+        </div>
 
-        <nav aria-label="Navegacion principal del sitio">
+        <nav aria-label="Navegacion principal del sitio" class="menu-principal">
              <ul>
                 <li><a href="#inicio">Perfil</a></li>
                 <li><a href="#infacademica">Formación académica</a></li>
@@ -243,23 +252,25 @@
         <hr>
         <section id="proyectos" aria-labelledby="proyectos-heading">
             <h2 id="proyectos-heading">Proyectos destacados</h2>
+            
+            <div class="proyectos-grid">
+                <article>
+                    <h3>Hoja de vida en HTML5</h3>
+                    <p><strong>Descripción:</strong> Página web personal desarrollada con HTML5 nativo, sin frameworks, aplicando etiquetas semánticas y criterios de accesibilidad.</p>
+                    <p><strong>Tecnologías:</strong> HTML5</p>
+                    <p><strong>Rol:</strong> Desarrollador único</p>
+                    <p><strong>Resultado:</strong> Página funcional, accesible y organizada para la materia de Tecnologías Web.</p>
+                    <p><strong>Enlace:</strong> <a href="https://github.com/HelpyBren/TecnoWeb1-Web00">HelpyBren/TecnoWeb1-Web00 en GitHub</a></p>
+                </article>
 
-            <article>
-                <h3>Hoja de vida en HTML5</h3>
-                <p><strong>Descripción:</strong> Página web personal desarrollada con HTML5 nativo, sin frameworks, aplicando etiquetas semánticas y criterios de accesibilidad.</p>
-                <p><strong>Tecnologías:</strong> HTML5</p>
-                <p><strong>Rol:</strong> Desarrollador único</p>
-                <p><strong>Resultado:</strong> Página funcional, accesible y organizada para la materia de Tecnologías Web.</p>
-                <p><strong>Enlace:</strong> <a href="https://github.com/HelpyBren/TecnoWeb1-Web00">HelpyBren/TecnoWeb1-Web00 en GitHub</a></p>
-            </article>
-
-            <article>
-                <h3>Sistema de gestión académica (proyecto de curso)</h3>
-                <p><strong>Descripción:</strong> Aplicación básica para el registro de notas y asistencia de estudiantes.</p>
-                <p><strong>Tecnologías:</strong> Python, SQL</p>
-                <p><strong>Rol:</strong> Desarrollador en equipo (backend)</p>
-                <p><strong>Resultado:</strong> Prototipo funcional presentado y aprobado en la materia correspondiente.</p>
-            </article>
+                <article>
+                    <h3>Sistema de gestión académica (proyecto de curso)</h3>
+                    <p><strong>Descripción:</strong> Aplicación básica para el registro de notas y asistencia de estudiantes.</p>
+                    <p><strong>Tecnologías:</strong> Python, SQL</p>
+                    <p><strong>Rol:</strong> Desarrollador en equipo (backend)</p>
+                    <p><strong>Resultado:</strong> Prototipo funcional presentado y aprobado en la materia correspondiente.</p>
+                </article>
+            </div>
         </section>
         <hr>
         <section id="portafolio" aria-labelledby="portafolio-heading">
@@ -356,11 +367,11 @@
             </form>
         </section>
         <hr>
-        <!-- Apartado de información general -->
-        <footer role="contentinfo">
-            <p><small>&copy; 2026 Brenett Eichentopf Sanchez. Todos los derechos reservados.</small></p>
-            <p><small>Sitio creado con HTML5 nativo.</small></p>
-        </footer>
     </main>
+    <!-- Apartado de información general -->
+    <footer role="contentinfo">
+        <p><small>&copy; 2026 Brenett Eichentopf Sanchez. Todos los derechos reservados.</small></p>
+        <p><small>Sitio creado con HTML5 nativo.</small></p>
+    </footer>
 </body>
 </html>

@@ -1,0 +1,477 @@
+/* ===========================================================
+   HOJA DE VIDA - Brenett Eichentopf Sanchez
+   Hoja de estilos principal (HTML5 + CSS3, sin frameworks)
+   =========================================================== */
+
+/* -----------------------------------------------------------
+   1. VARIABLES DE COLOR Y TIPOGRAFÍA
+   ----------------------------------------------------------- */
+:root {
+    /* Paleta principal */
+    --color-oscuro: #205a73;      /* azul petróleo - encabezado, pie de página */
+    --color-medio: #317b9c;       /* azul medio - enlaces, bordes, botones */
+    --color-acento: #eee58a;      /* amarillo pálido - resaltados y hover */
+
+    /* Colores de apoyo */
+    --color-fondo: #ffffff;
+    --color-fondo-alterno: #f2f8fa;
+    --color-texto: #22323a;
+    --color-texto-claro: #f5f7f2;
+    --color-borde: #cfe6ee;
+
+    /* Tipografía */
+    --fuente-titulos: "Merriweather", Georgia, serif;
+    --fuente-texto: Arial, Helvetica, sans-serif;
+}
+
+/* -----------------------------------------------------------
+   2. ESTILOS GENERALES
+   ----------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-texto);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    color: var(--color-oscuro);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0 0 0.3rem 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    border-bottom: 3px solid var(--color-acento);
+    padding-bottom: 0.4rem;
+    margin-bottom: 1.2rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+    color: var(--color-medio);
+}
+
+p {
+    max-width: 70ch;
+}
+
+a {
+    color: var(--color-medio);
+    text-decoration: underline;
+}
+
+a:hover,
+a:focus {
+    color: var(--color-oscuro);
+    background-color: var(--color-acento);
+}
+
+mark {
+    background-color: var(--color-acento);
+    color: var(--color-oscuro);
+    padding: 0 0.2rem;
+}
+
+small {
+    color: #587580;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--color-borde);
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Enlace "Saltar al contenido principal": oculto hasta recibir foco */
+body > a[href="#main-content"] {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background-color: var(--color-oscuro);
+    color: var(--color-texto-claro);
+    padding: 0.6rem 1rem;
+    z-index: 100;
+}
+
+body > a[href="#main-content"]:focus {
+    left: 0;
+}
+
+/* -----------------------------------------------------------
+   3. ENCABEZADO (HEADER)
+   ----------------------------------------------------------- */
+header {
+    background-color: var(--color-oscuro);
+    color: var(--color-texto-claro);
+    padding-bottom: 1.5rem;
+}
+
+header address {
+    font-style: normal;
+    color: var(--color-texto-claro);
+}
+
+header a {
+    color: var(--color-acento);
+}
+
+header a:hover,
+header a:focus {
+    color: var(--color-oscuro);
+    background-color: var(--color-acento);
+}
+
+header picture img {
+    display: block;
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+}
+
+/* Flexbox: foto de perfil + datos personales, uno junto al otro */
+.header-info {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem 0 2rem;
+    flex-wrap: wrap;
+}
+
+.header-foto {
+    border-radius: 50%;
+    border: 4px solid var(--color-acento);
+}
+
+.header-texto h1 {
+    color: var(--color-texto-claro);
+}
+
+/* Flexbox: menú de navegación en fila */
+.menu-principal ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.2rem;
+    list-style: none;
+    margin: 1.5rem 2rem 0 2rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid rgba(245, 247, 242, 0.25);
+    border-bottom: 1px solid rgba(245, 247, 242, 0.25);
+}
+
+.menu-principal a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.2rem 0.4rem;
+}
+
+header > p {
+    margin: 1rem 2rem 0 2rem;
+}
+
+/* -----------------------------------------------------------
+   4. SECCIONES PRINCIPALES
+   ----------------------------------------------------------- */
+main {
+    display: block;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 2.5rem 2rem;
+}
+
+/* Fondo alterno para diferenciar secciones sin usar solo <hr> */
+section:nth-of-type(even) {
+    background-color: var(--color-fondo-alterno);
+}
+
+article {
+    background-color: var(--color-fondo);
+    border-left: 4px solid var(--color-medio);
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+section:nth-of-type(even) article {
+    background-color: var(--color-fondo);
+}
+
+/* -----------------------------------------------------------
+   5. PERFIL PROFESIONAL
+   ----------------------------------------------------------- */
+#inicio picture img {
+    border-radius: 8px;
+    border: 1px solid var(--color-borde);
+}
+
+aside {
+    border: 1px dashed var(--color-medio);
+    background-color: var(--color-fondo-alterno);
+    padding: 1rem 1.2rem;
+    margin-top: 1.2rem;
+}
+
+/* -----------------------------------------------------------
+   6. HABILIDADES
+   ----------------------------------------------------------- */
+
+/* Flexbox: los tres bloques de habilidades en columnas */
+.habilidades-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.habilidades-columnas details {
+    flex: 1 1 260px;
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+}
+
+.habilidades-columnas summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--color-oscuro);
+}
+
+meter {
+    width: 150px;
+    vertical-align: middle;
+    margin-left: 0.4rem;
+}
+
+progress {
+    width: 100%;
+    max-width: 400px;
+    height: 1.2rem;
+}
+
+/* -----------------------------------------------------------
+   7. CERTIFICACIONES
+   ----------------------------------------------------------- */
+#certificaciones ul {
+    list-style: square;
+    padding-left: 1.4rem;
+}
+
+#certificaciones li {
+    margin-bottom: 0.6rem;
+}
+
+/* -----------------------------------------------------------
+   8. TABLA DE IDIOMAS
+   ----------------------------------------------------------- */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--color-fondo);
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 0.6rem;
+    color: var(--color-oscuro);
+}
+
+th, td {
+    border: 1px solid var(--color-borde);
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--color-medio);
+    color: var(--color-texto-claro);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--color-fondo-alterno);
+}
+
+/* -----------------------------------------------------------
+   9. PROYECTOS DESTACADOS
+   ----------------------------------------------------------- */
+
+/* CSS Grid: tarjetas de proyecto en dos columnas */
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.proyectos-grid article {
+    margin-bottom: 0;
+}
+
+/* -----------------------------------------------------------
+   10. PORTAFOLIO MULTIMEDIA
+   ----------------------------------------------------------- */
+#portafolio figure {
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    padding: 1rem;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+}
+
+#portafolio figcaption {
+    margin-top: 0.6rem;
+    color: #587580;
+    font-size: 0.9rem;
+}
+
+video, audio {
+    max-width: 100%;
+}
+
+/* -----------------------------------------------------------
+   11. CONTACTO
+   ----------------------------------------------------------- */
+dialog {
+    position: static;
+    border: 2px solid var(--color-medio);
+    border-radius: 6px;
+    background-color: var(--color-fondo-alterno);
+    padding: 1rem 1.5rem;
+    max-width: 400px;
+    width: 100%;
+    margin: 0 0 1.5rem 0;
+}
+
+form fieldset {
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 1.2rem 1.5rem;
+    max-width: 500px;
+}
+
+form legend {
+    font-weight: bold;
+    color: var(--color-oscuro);
+    padding: 0 0.5rem;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: 3px solid var(--color-acento);
+    border-color: var(--color-medio);
+}
+
+button {
+    background-color: var(--color-medio);
+    color: var(--color-texto-claro);
+    border: none;
+    border-radius: 4px;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 0.5rem;
+}
+
+button:hover,
+button:focus {
+    background-color: var(--color-oscuro);
+}
+
+button[type="reset"] {
+    background-color: #7a7a7a;
+}
+
+button[type="reset"]:hover {
+    background-color: #565656;
+}
+
+/* -----------------------------------------------------------
+   12. PIE DE PÁGINA (FOOTER)
+   ----------------------------------------------------------- */
+footer {
+    background-color: var(--color-oscuro);
+    color: var(--color-texto-claro);
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+footer small {
+    color: var(--color-texto-claro);
+}
+
+/* -----------------------------------------------------------
+   13. DISEÑO RESPONSIVE (MEDIA QUERY)
+   ----------------------------------------------------------- */
+@media (max-width: 700px) {
+
+    .header-info {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem 1rem 0 1rem;
+    }
+
+    .menu-principal ul {
+        flex-direction: column;
+        margin: 1.5rem 1rem 0 1rem;
+    }
+
+    header > p {
+        margin: 1rem 1rem 0 1rem;
+        text-align: center;
+    }
+
+    section {
+        padding: 1.8rem 1.2rem;
+    }
+
+    .proyectos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .habilidades-columnas {
+        flex-direction: column;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+}
